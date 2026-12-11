@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1796945858 source:c:\users\egor\desktop\lr2_part2_var17\function.c
+	"function.h"
+
+1796945858 c:\users\egor\desktop\lr2_part2_var17\function.h
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+
+1796945858 source:c:\users\egor\desktop\lr2_part2_var17\main.c
+	"function.h"
+
